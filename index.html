@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Fotos Interactiva</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22></text></svg>">
+</head>
+<body>
+    <header>
+        <h1>Galería de fotos</h1>
+        
+    </header>
+
+    <main>
+        <section class="instructions">
+            <h2>Instrucciones:</h2>
+            <div class="instruction-grid">
+                <div class="instruction">
+                    <span class="icon"></span>
+                    <p><strong>Con mouse:</strong> Pasa el cursor sobre cualquier imagen</p>
+                </div>
+                <div class="instruction">
+                    <span class="icon"></span>
+                    <p><strong>Con teclado:</strong> Usa la tecla TAB para navegar entre imágenes</p>
+                </div>
+                <div class="instruction">
+                    <span class="icon"></span>
+                    <p><strong>Toca/Click:</strong> Haz clic en cualquier imagen</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-container">
+            <h2>Mis Imagenes</h2>
+            
+            <div class="gallery-controls">
+                <button id="toggle-info" class="btn">Mostrar/Ocultar Info</button>
+                <button id="log-images" class="btn">Ver en Consola</button>
+            </div>
+            
+            <div class="gallery" id="image-gallery">
+                <!-- Las 6 imágenes locales -->
+                <img src="/images/beach.jpeg" alt="Playa">
+                <img src="/images/city.jpeg" alt="Ciudad">
+                <img src="/images/desert.jpeg" alt="Desierto">
+                <img src="/images/dog.jpeg" alt="Perro">
+                <img src="/images/forest.jpeg" alt="Bosque">
+                <img src="/images/mountain.jpeg" alt="Montaña">
+            </div>
+            
+        </section>
+
+        <section class="info-panel">
+            <h2>Información de la Imagen</h2>
+            <div id="image-info" class="info-box">
+                <div class="placeholder">
+                    <p class="prompt">Desliza el mouse sobre una imagen para ver sus detalles aquí</p>
+                    <p class="hint">Usa el teclado (TAB) y el mouse para comparar la experiencia</p>
+                </div>
+                <div class="details" style="display: none;">
+                    <h3 id="info-title">Detalles de la Imagen</h3>
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <span class="label">Texto alternativo (alt):</span>
+                            <span id="info-alt" class="value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Fuente (src):</span>
+                            <span id="info-src" class="value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Dimensiones:</span>
+                            <span id="info-dimensions" class="value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Índice en galería:</span>
+                            <span id="info-index" class="value"></span>
+                        </div>
+                    </div>
+                    <div class="image-preview" id="info-preview"></div>
+                </div>
+            </div>
+            
+            <div class="status-bar">
+                <span id="focus-status">Estado: Ninguna imagen seleccionada</span>
+                <span id="image-count">Total: 6 imágenes</span>
+            </div>
+        </section>
+
+        
+    </main>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
